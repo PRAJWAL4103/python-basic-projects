@@ -1,0 +1,9 @@
+{
+    "name": "Prajwal",
+    "isStudent": true,
+    "address": {
+        "City": "Pune",
+        "Country": "India"
+    },
+    "subjects": ["Python", "AI/ML"]
+}
